@@ -45,14 +45,14 @@ echo "<h2>Listado de productos</h2>";
 
 foreach ($productos as $producto) {
 
-    // 4. Mostrar el nombre y el precio
+    
     echo "Nombre: " . $producto["nombre"] . "<br>";
     echo "Precio: $" . $producto["precio"] . "<br>";
     echo "<hr>";
 
 }
 
-// 5. Mostrar productos con precio superior a $100.000
+
 
 echo "<h2>Productos con precio superior a $100.000</h2>";
 
@@ -67,6 +67,9 @@ foreach ($productos as $producto) {
     }
 
 }
+
+
+
 
 ?>
 
