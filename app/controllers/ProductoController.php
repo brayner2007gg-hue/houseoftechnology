@@ -17,6 +17,17 @@ public function index($mensaje = null)
 }
 
 
+// Recibir información de un producto enviada en formato JSON.
+public function guardarJson()
+{
+    $json = file_get_contents("php://input");
+
+    $datos = json_decode($json, true);
+
+    print_r($datos);
+}
+
+
 // Consultar los productos y devolverlos en formato JSON.
 public function listarJson()
 {
