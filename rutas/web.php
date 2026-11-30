@@ -3,8 +3,10 @@
 $rutas = [
 
     "GET" => [
+        "/" => ["HomeController", "index"],
 
         "/productos" => ["ProductoController", "index"],
+        "/api/productos" => ["ProductoController", "listarJson"],
         "/productos/crear" => ["ProductoController", "crear"],
         "/productos/editar" => ["ProductoController", "editar"],
         "/productos/eliminar" => ["ProductoController", "eliminar"],
@@ -12,7 +14,6 @@ $rutas = [
         "/clientes" => ["ClienteController", "index"],
         "/clientes/crear" => ["ClienteController", "crear"],
         "/clientes/editar" => ["ClienteController", "editar"],
-        "/clientes/eliminar" => ["ClienteController", "eliminar"],
 
         "/proveedores" => ["ProveedorController", "index"],
         "/proveedores/crear" => ["ProveedorController", "crear"],
@@ -25,17 +26,21 @@ $rutas = [
 
         "/compras" => ["CompraController", "index"],
         "/compras/crear" => ["CompraController", "crear"],
-        "/compras/editar" => ["CompraController", "editar"]
+        "/compras/detalle" => ["CompraController", "detalle"],
 
+        "/pedidos" => ["PedidoController", "index"],
+        "/pedidos/crear" => ["PedidoController", "crear"],
+        "/pedidos/detalle" => ["PedidoController", "detalle"]
     ],
 
     "POST" => [
-
+        "/api/productos" => ["ProductoController", "guardarJson"],
         "/productos/crear" => ["ProductoController", "guardar"],
         "/productos/actualizar" => ["ProductoController", "actualizar"],
 
         "/clientes/crear" => ["ClienteController", "guardar"],
         "/clientes/actualizar" => ["ClienteController", "actualizar"],
+        "/clientes/eliminar" => ["ClienteController", "eliminar"],
 
         "/proveedores/crear" => ["ProveedorController", "guardar"],
         "/proveedores/actualizar" => ["ProveedorController", "actualizar"],
@@ -45,11 +50,9 @@ $rutas = [
         "/ventas/eliminar" => ["VentaController", "eliminar"],
 
         "/compras/crear" => ["CompraController", "guardar"],
-        "/compras/actualizar" => ["CompraController", "actualizar"],
-        "/compras/eliminar" => ["CompraController", "eliminar"]
-
+        "/pedidos/crear" => ["PedidoController", "guardar"]
     ]
 
 ];
 
-?>
+return $rutas;
