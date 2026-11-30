@@ -6,6 +6,7 @@ $rutas = [
         "/" => ["HomeController", "index"],
 
         "/productos" => ["ProductoController", "index"],
+        "/api/productos" => ["ProductoController", "listarJson"],
         "/productos/crear" => ["ProductoController", "crear"],
         "/productos/editar" => ["ProductoController", "editar"],
         "/productos/eliminar" => ["ProductoController", "eliminar"],
