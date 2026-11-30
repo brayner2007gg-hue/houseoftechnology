@@ -60,7 +60,8 @@ class Compra
 
     public function guardar($idProveedor, $fecha, $detalles)
     {
-        return $this->connection->transactional(function () use ($idProveedor, $fecha, $detalles) {
+        $this->connection->beginTransaction();
+        try {
             $this->validarProveedor($idProveedor);
             $total = $this->calcularTotal($detalles);
 
@@ -76,8 +77,14 @@ class Compra
 
             $idCompra = (int) $this->connection->lastInsertId();
             $this->guardarDetallesYActualizarStock($idCompra, $detalles);
+            $this->connection->commit();
             return $idCompra;
-        });
+        } catch (Throwable $e) {
+            if ($this->connection->inTransaction()) {
+                $this->connection->rollBack();
+            }
+            throw $e;
+        }
     }
 
     public function actualizar($id, $idProveedor, $fecha, $detalles)
