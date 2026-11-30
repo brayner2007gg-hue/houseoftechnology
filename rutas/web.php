@@ -52,4 +52,6 @@ $rutas = [
 
 ];
 
+return $rutas;
+
 ?>
