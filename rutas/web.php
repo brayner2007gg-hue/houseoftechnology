@@ -4,6 +4,8 @@ $rutas = [
 
     "GET" => [
 
+        "/" => ["HomeController", "index"],
+
         "/productos" => ["ProductoController", "index"],
         "/productos/crear" => ["ProductoController", "crear"],
         "/productos/editar" => ["ProductoController", "editar"],
