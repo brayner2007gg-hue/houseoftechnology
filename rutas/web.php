@@ -25,7 +25,11 @@ $rutas = [
 
         "/compras" => ["CompraController", "index"],
         "/compras/crear" => ["CompraController", "crear"],
-        "/compras/detalle" => ["CompraController", "detalle"]
+        "/compras/detalle" => ["CompraController", "detalle"],
+
+        "/pedidos" => ["PedidoController", "index"],
+        "/pedidos/crear" => ["PedidoController", "crear"],
+        "/pedidos/detalle" => ["PedidoController", "detalle"]
     ],
 
     "POST" => [
@@ -43,7 +47,8 @@ $rutas = [
         "/ventas/actualizar" => ["VentaController", "actualizar"],
         "/ventas/eliminar" => ["VentaController", "eliminar"],
 
-        "/compras/crear" => ["CompraController", "guardar"]
+        "/compras/crear" => ["CompraController", "guardar"],
+        "/pedidos/crear" => ["PedidoController", "guardar"]
     ]
 
 ];
