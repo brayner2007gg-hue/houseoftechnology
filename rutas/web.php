@@ -34,6 +34,7 @@ $rutas = [
     ],
 
     "POST" => [
+        "/api/productos" => ["ProductoController", "guardarJson"],
         "/productos/crear" => ["ProductoController", "guardar"],
         "/productos/actualizar" => ["ProductoController", "actualizar"],
 
