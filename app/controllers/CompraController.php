@@ -16,8 +16,7 @@ class CompraController
         $compraModel = new Compra();
         $proveedores = $compraModel->getProveedores();
         $productos = $compraModel->getProductos();
-        $error = $_SESSION['error_compra'] ?? null;
-        unset($_SESSION['error_compra']);
+        $error = null;
         require_once __DIR__ . "/../views/compras/crear.php";
     }
 
@@ -51,9 +50,12 @@ class CompraController
             header("Location: /compras");
             exit;
         } catch (Throwable $e) {
-            $_SESSION['error_compra'] = $e->getMessage();
-            header("Location: /compras/crear");
-            exit;
+            http_response_code(400);
+            $error = $e->getMessage();
+            $compraModel = new Compra();
+            $proveedores = $compraModel->getProveedores();
+            $productos = $compraModel->getProductos();
+            require __DIR__ . "/../views/compras/crear.php";
         }
     }
 
