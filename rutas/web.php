@@ -3,7 +3,6 @@
 $rutas = [
 
     "GET" => [
-
         "/" => ["HomeController", "index"],
 
         "/productos" => ["ProductoController", "index"],
@@ -14,7 +13,6 @@ $rutas = [
         "/clientes" => ["ClienteController", "index"],
         "/clientes/crear" => ["ClienteController", "crear"],
         "/clientes/editar" => ["ClienteController", "editar"],
-        "/clientes/eliminar" => ["ClienteController", "eliminar"],
 
         "/proveedores" => ["ProveedorController", "index"],
         "/proveedores/crear" => ["ProveedorController", "crear"],
@@ -28,16 +26,15 @@ $rutas = [
         "/compras" => ["CompraController", "index"],
         "/compras/crear" => ["CompraController", "crear"],
         "/compras/editar" => ["CompraController", "editar"]
-
     ],
 
     "POST" => [
-
         "/productos/crear" => ["ProductoController", "guardar"],
         "/productos/actualizar" => ["ProductoController", "actualizar"],
 
         "/clientes/crear" => ["ClienteController", "guardar"],
         "/clientes/actualizar" => ["ClienteController", "actualizar"],
+        "/clientes/eliminar" => ["ClienteController", "eliminar"],
 
         "/proveedores/crear" => ["ProveedorController", "guardar"],
         "/proveedores/actualizar" => ["ProveedorController", "actualizar"],
@@ -49,11 +46,8 @@ $rutas = [
         "/compras/crear" => ["CompraController", "guardar"],
         "/compras/actualizar" => ["CompraController", "actualizar"],
         "/compras/eliminar" => ["CompraController", "eliminar"]
-
     ]
 
 ];
 
 return $rutas;
-
-?>
