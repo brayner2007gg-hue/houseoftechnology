@@ -15,6 +15,8 @@ $rutas = [
         "/personas/crear" => ["PersonaController", "crear"],
         "/usuarios" => ["UsuarioController", "index"],
         "/usuarios/crear" => ["UsuarioController", "crear"],
+        "/usuarios/login" => ["UsuarioController", "login"],
+        "/usuarios/cerrar-sesion" => ["UsuarioController", "cerrarSesion"],
 
         "/clientes" => ["ClienteController", "index"],
         "/clientes/crear" => ["ClienteController", "crear"],
@@ -45,6 +47,7 @@ $rutas = [
 
         "/personas/crear" => ["PersonaController", "guardar"],
         "/usuarios/crear" => ["UsuarioController", "guardar"],
+        "/usuarios/login" => ["UsuarioController", "autenticar"],
 
         "/clientes/crear" => ["ClienteController", "guardar"],
         "/clientes/actualizar" => ["ClienteController", "actualizar"],
