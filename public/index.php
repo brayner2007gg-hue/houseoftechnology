@@ -10,6 +10,8 @@ require_once __DIR__ . "/../app/controllers/PedidoController.php";
 require_once __DIR__ . "/../app/controllers/PagoController.php";
 require_once __DIR__ . "/../app/controllers/CarritoController.php";
 require_once __DIR__ . "/../app/controllers/HomeController.php";
+require_once __DIR__ . "/../app/controllers/PersonaController.php";
+require_once __DIR__ . "/../app/controllers/UsuarioController.php";
 
 $rutas = require_once dirname(__DIR__) . "/rutas/web.php";
 
@@ -27,10 +29,8 @@ if ($enrutamiento != null) {
     $controlador->$nMetodo();
 
 } else {
-
     http_response_code(404);
     echo "Ruta no encontrada";
-
 }
 
 ?>

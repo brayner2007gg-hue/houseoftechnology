@@ -11,6 +11,11 @@ $rutas = [
         "/productos/editar" => ["ProductoController", "editar"],
         "/productos/eliminar" => ["ProductoController", "eliminar"],
 
+        "/personas" => ["PersonaController", "index"],
+        "/personas/crear" => ["PersonaController", "crear"],
+        "/usuarios" => ["UsuarioController", "index"],
+        "/usuarios/crear" => ["UsuarioController", "crear"],
+
         "/clientes" => ["ClienteController", "index"],
         "/clientes/crear" => ["ClienteController", "crear"],
         "/clientes/editar" => ["ClienteController", "editar"],
@@ -37,6 +42,9 @@ $rutas = [
         "/api/productos" => ["ProductoController", "guardarJson"],
         "/productos/crear" => ["ProductoController", "guardar"],
         "/productos/actualizar" => ["ProductoController", "actualizar"],
+
+        "/personas/crear" => ["PersonaController", "guardar"],
+        "/usuarios/crear" => ["UsuarioController", "guardar"],
 
         "/clientes/crear" => ["ClienteController", "guardar"],
         "/clientes/actualizar" => ["ClienteController", "actualizar"],
